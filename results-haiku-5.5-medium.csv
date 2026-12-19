@@ -1,0 +1,28 @@
+run_id,task_id,task_label,arm,tool_output_tokens,credits_used,system_steering_tokens,conversation_tokens,turns,rtk_recalls,rtk_bypasses,pass_at_1,duration_sec,model,effort
+r001_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,25.2,claude-haiku-5.5,medium
+r002_T1_steering,T1,Git Triage,steering,,,,,,,,1,31.18,claude-haiku-5.5,medium
+r003_T1_hook,T1,Git Triage,hook,,,,,,,,1,39.13,claude-haiku-5.5,medium
+r004_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,20.3,claude-haiku-5.5,medium
+r005_T3_steering,T3,Test Suite,steering,,,,,,,,1,23.95,claude-haiku-5.5,medium
+r006_T3_hook,T3,Test Suite,hook,,,,,,,,1,19.22,claude-haiku-5.5,medium
+r007_T6_baseline,T6,Edge: Exact Diff,baseline,,,,,,,,1,20.91,claude-haiku-5.5,medium
+r008_T6_steering,T6,Edge: Exact Diff,steering,,,,,,,,1,22.84,claude-haiku-5.5,medium
+r009_T6_hook,T6,Edge: Exact Diff,hook,,,,,,,,1,19.73,claude-haiku-5.5,medium
+r010_T1_steering,T1,Git Triage,steering,,,,,,,,1,31.73,claude-haiku-5.5,medium
+r011_T1_hook,T1,Git Triage,hook,,,,,,,,1,30.14,claude-haiku-5.5,medium
+r012_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,24.64,claude-haiku-5.5,medium
+r013_T3_steering,T3,Test Suite,steering,,,,,,,,1,23.33,claude-haiku-5.5,medium
+r014_T3_hook,T3,Test Suite,hook,,,,,,,,1,19.33,claude-haiku-5.5,medium
+r015_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,21.0,claude-haiku-5.5,medium
+r016_T6_steering,T6,Edge: Exact Diff,steering,,,,,,,,1,22.66,claude-haiku-5.5,medium
+r017_T6_hook,T6,Edge: Exact Diff,hook,,,,,,,,1,22.97,claude-haiku-5.5,medium
+r018_T6_baseline,T6,Edge: Exact Diff,baseline,,,,,,,,1,20.09,claude-haiku-5.5,medium
+r019_T1_hook,T1,Git Triage,hook,,,,,,,,1,32.27,claude-haiku-5.5,medium
+r020_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,31.23,claude-haiku-5.5,medium
+r021_T1_steering,T1,Git Triage,steering,,,,,,,,1,33.92,claude-haiku-5.5,medium
+r022_T3_hook,T3,Test Suite,hook,,,,,,,,1,20.86,claude-haiku-5.5,medium
+r023_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,20.03,claude-haiku-5.5,medium
+r024_T3_steering,T3,Test Suite,steering,,,,,,,,1,21.71,claude-haiku-5.5,medium
+r025_T6_hook,T6,Edge: Exact Diff,hook,,,,,,,,1,23.15,claude-haiku-5.5,medium
+r026_T6_baseline,T6,Edge: Exact Diff,baseline,,,,,,,,1,22.87,claude-haiku-5.5,medium
+r027_T6_steering,T6,Edge: Exact Diff,steering,,,,,,,,1,25.0,claude-haiku-5.5,medium

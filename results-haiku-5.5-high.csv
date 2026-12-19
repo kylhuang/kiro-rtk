@@ -1,0 +1,37 @@
+run_id,task_id,task_label,arm,tool_output_tokens,credits_used,system_steering_tokens,conversation_tokens,turns,rtk_recalls,rtk_bypasses,pass_at_1,duration_sec,model,effort
+r001_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,47.44,claude-haiku-5.5,high
+r002_T1_steering,T1,Git Triage,steering,,,,,,,,0,11.21,claude-haiku-5.5,high
+r003_T1_hook,T1,Git Triage,hook,,,,,,,,1,42.2,claude-haiku-5.5,high
+r004_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,27.78,claude-haiku-5.5,high
+r005_T3_steering,T3,Test Suite,steering,,,,,,,,1,40.4,claude-haiku-5.5,high
+r006_T3_hook,T3,Test Suite,hook,,,,,,,,1,20.81,claude-haiku-5.5,high
+r007_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,30.48,claude-haiku-5.5,high
+r008_T4_steering,T4,Lint & Types,steering,,,,,,,,1,32.49,claude-haiku-5.5,high
+r009_T4_hook,T4,Lint & Types,hook,,,,,,,,1,35.08,claude-haiku-5.5,high
+r010_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,0,37.03,claude-haiku-5.5,high
+r011_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,25.75,claude-haiku-5.5,high
+r012_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,20.39,claude-haiku-5.5,high
+r013_T1_steering,T1,Git Triage,steering,,,,,,,,1,47.12,claude-haiku-5.5,high
+r014_T1_hook,T1,Git Triage,hook,,,,,,,,1,44.56,claude-haiku-5.5,high
+r015_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,51.75,claude-haiku-5.5,high
+r016_T3_steering,T3,Test Suite,steering,,,,,,,,1,34.79,claude-haiku-5.5,high
+r017_T3_hook,T3,Test Suite,hook,,,,,,,,1,27.42,claude-haiku-5.5,high
+r018_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,31.36,claude-haiku-5.5,high
+r019_T4_steering,T4,Lint & Types,steering,,,,,,,,1,37.74,claude-haiku-5.5,high
+r020_T4_hook,T4,Lint & Types,hook,,,,,,,,1,31.28,claude-haiku-5.5,high
+r021_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,20.32,claude-haiku-5.5,high
+r022_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,27.55,claude-haiku-5.5,high
+r023_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,21.62,claude-haiku-5.5,high
+r024_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,34.75,claude-haiku-5.5,high
+r025_T1_hook,T1,Git Triage,hook,,,,,,,,1,35.59,claude-haiku-5.5,high
+r026_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,52.07,claude-haiku-5.5,high
+r027_T1_steering,T1,Git Triage,steering,,,,,,,,1,48.27,claude-haiku-5.5,high
+r028_T3_hook,T3,Test Suite,hook,,,,,,,,1,39.93,claude-haiku-5.5,high
+r029_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,22.49,claude-haiku-5.5,high
+r030_T3_steering,T3,Test Suite,steering,,,,,,,,1,33.74,claude-haiku-5.5,high
+r031_T4_hook,T4,Lint & Types,hook,,,,,,,,1,42.38,claude-haiku-5.5,high
+r032_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,26.75,claude-haiku-5.5,high
+r033_T4_steering,T4,Lint & Types,steering,,,,,,,,1,39.17,claude-haiku-5.5,high
+r034_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,25.96,claude-haiku-5.5,high
+r035_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,27.63,claude-haiku-5.5,high
+r036_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,147.39,claude-haiku-5.5,high

@@ -1,0 +1,2770 @@
+{
+  "schema": "orderflow.webhook.batch.v1",
+  "count": 120,
+  "events": [
+    {
+      "id": "evt_00001",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:00:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00001",
+        "customerId": "cust_01",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00002",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:01:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00002",
+        "customerId": "cust_02",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00003",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:02:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00003",
+        "customerId": "cust_03",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00004",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:03:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00004",
+        "customerId": "cust_04",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00005",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:04:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00005",
+        "customerId": "cust_05",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00006",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:05:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00006",
+        "customerId": "cust_06",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00007",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:06:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00007",
+        "customerId": "cust_07",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00008",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:07:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00008",
+        "customerId": "cust_08",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00009",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:08:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00009",
+        "customerId": "cust_09",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00010",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:09:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00010",
+        "customerId": "cust_10",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00011",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:10:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00011",
+        "customerId": "cust_11",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00012",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:11:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00012",
+        "customerId": "cust_12",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00013",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:12:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00013",
+        "customerId": "cust_13",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00014",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:13:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00014",
+        "customerId": "cust_14",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00015",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:14:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00015",
+        "customerId": "cust_15",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00016",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:15:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00016",
+        "customerId": "cust_16",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00017",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:16:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00017",
+        "customerId": "cust_17",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00018",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:17:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00018",
+        "customerId": "cust_01",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00019",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:18:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00019",
+        "customerId": "cust_02",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00020",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:19:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00020",
+        "customerId": "cust_03",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00021",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:20:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00021",
+        "customerId": "cust_04",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00022",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:21:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00022",
+        "customerId": "cust_05",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00023",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:22:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00023",
+        "customerId": "cust_06",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00024",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:23:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00024",
+        "customerId": "cust_07",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00025",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:24:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00025",
+        "customerId": "cust_08",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00026",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:25:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00026",
+        "customerId": "cust_09",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00027",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:26:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00027",
+        "customerId": "cust_10",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00028",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:27:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00028",
+        "customerId": "cust_11",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00029",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:28:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00029",
+        "customerId": "cust_12",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00030",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:29:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00030",
+        "customerId": "cust_13",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00031",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:30:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00031",
+        "customerId": "cust_14",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00032",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:31:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00032",
+        "customerId": "cust_15",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00033",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:32:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00033",
+        "customerId": "cust_16",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00034",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:33:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00034",
+        "customerId": "cust_17",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00035",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:34:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00035",
+        "customerId": "cust_01",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00036",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:35:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00036",
+        "customerId": "cust_02",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00037",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:36:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00037",
+        "customerId": "cust_03",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00038",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:37:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00038",
+        "customerId": "cust_04",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00039",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:38:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00039",
+        "customerId": "cust_05",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00040",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:39:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00040",
+        "customerId": "cust_06",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00041",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:40:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00041",
+        "customerId": "cust_07",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00042",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:41:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00042",
+        "customerId": "cust_08",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00043",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:42:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00043",
+        "customerId": "cust_09",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00044",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:43:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00044",
+        "customerId": "cust_10",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00045",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:44:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00045",
+        "customerId": "cust_11",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00046",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:45:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00046",
+        "customerId": "cust_12",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00047",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:46:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00047",
+        "customerId": "cust_13",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00048",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:47:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00048",
+        "customerId": "cust_14",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00049",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:48:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00049",
+        "customerId": "cust_15",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00050",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:49:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00050",
+        "customerId": "cust_16",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00051",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:50:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00051",
+        "customerId": "cust_17",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00052",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:51:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00052",
+        "customerId": "cust_01",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00053",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:52:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00053",
+        "customerId": "cust_02",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00054",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:53:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00054",
+        "customerId": "cust_03",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00055",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:54:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00055",
+        "customerId": "cust_04",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00056",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:55:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00056",
+        "customerId": "cust_05",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00057",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:56:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00057",
+        "customerId": "cust_06",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00058",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:57:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00058",
+        "customerId": "cust_07",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00059",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:58:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00059",
+        "customerId": "cust_08",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00060",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T08:59:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00060",
+        "customerId": "cust_09",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00061",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:00:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00061",
+        "customerId": "cust_10",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00062",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:01:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00062",
+        "customerId": "cust_11",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00063",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:02:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00063",
+        "customerId": "cust_12",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00064",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:03:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00064",
+        "customerId": "cust_13",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00065",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:04:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00065",
+        "customerId": "cust_14",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00066",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:05:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00066",
+        "customerId": "cust_15",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00067",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:06:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00067",
+        "customerId": "cust_16",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00068",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:07:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00068",
+        "customerId": "cust_17",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00069",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:08:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00069",
+        "customerId": "cust_01",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00070",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:09:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00070",
+        "customerId": "cust_02",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00071",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:10:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00071",
+        "customerId": "cust_03",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00072",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:11:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00072",
+        "customerId": "cust_04",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00073",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:12:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00073",
+        "customerId": "cust_05",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00074",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:13:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00074",
+        "customerId": "cust_06",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00075",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:14:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00075",
+        "customerId": "cust_07",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00076",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:15:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00076",
+        "customerId": "cust_08",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00077",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:16:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00077",
+        "customerId": "cust_09",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00078",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:17:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00078",
+        "customerId": "cust_10",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00079",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:18:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00079",
+        "customerId": "cust_11",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00080",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:19:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00080",
+        "customerId": "cust_12",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00081",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:20:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00081",
+        "customerId": "cust_13",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00082",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:21:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00082",
+        "customerId": "cust_14",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00083",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:22:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00083",
+        "customerId": "cust_15",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00084",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:23:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00084",
+        "customerId": "cust_16",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00085",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:24:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00085",
+        "customerId": "cust_17",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00086",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:25:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00086",
+        "customerId": "cust_01",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00087",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:26:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00087",
+        "customerId": "cust_02",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00088",
+      "type": "order.failed",
+      "createdAtIso": "2026-11-15T09:27:00Z",
+      "delivery": {
+        "status": "failed",
+        "attempts": 4,
+        "lastHttpStatus": 401,
+        "error": {
+          "code": "SIGNATURE_EXPIRED",
+          "clockSkewSec": 418,
+          "endpoint": "https://hooks.merchant.example/orders"
+        }
+      },
+      "data": {
+        "orderId": "ord_00088",
+        "customerId": "cust_03",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00089",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:28:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00089",
+        "customerId": "cust_04",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00090",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:29:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00090",
+        "customerId": "cust_05",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00091",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:30:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00091",
+        "customerId": "cust_06",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00092",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:31:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00092",
+        "customerId": "cust_07",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00093",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:32:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00093",
+        "customerId": "cust_08",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00094",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:33:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00094",
+        "customerId": "cust_09",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00095",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:34:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00095",
+        "customerId": "cust_10",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00096",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:35:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00096",
+        "customerId": "cust_11",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00097",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:36:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00097",
+        "customerId": "cust_12",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00098",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:37:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00098",
+        "customerId": "cust_13",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00099",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:38:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00099",
+        "customerId": "cust_14",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00100",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:39:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00100",
+        "customerId": "cust_15",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00101",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:40:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00101",
+        "customerId": "cust_16",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00102",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:41:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00102",
+        "customerId": "cust_17",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00103",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:42:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00103",
+        "customerId": "cust_01",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00104",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:43:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00104",
+        "customerId": "cust_02",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00105",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:44:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00105",
+        "customerId": "cust_03",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00106",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:45:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00106",
+        "customerId": "cust_04",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00107",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:46:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00107",
+        "customerId": "cust_05",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00108",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:47:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00108",
+        "customerId": "cust_06",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00109",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:48:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00109",
+        "customerId": "cust_07",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00110",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:49:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00110",
+        "customerId": "cust_08",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00111",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:50:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00111",
+        "customerId": "cust_09",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00112",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:51:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00112",
+        "customerId": "cust_10",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 2250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00113",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:52:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00113",
+        "customerId": "cust_11",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 2500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00114",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:53:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00114",
+        "customerId": "cust_12",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 2750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00115",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:54:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00115",
+        "customerId": "cust_13",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 3000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00116",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:55:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00116",
+        "customerId": "cust_14",
+        "region": "US-CA",
+        "currency": "USD",
+        "totalMinor": 3250,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00117",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:56:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00117",
+        "customerId": "cust_15",
+        "region": "US-NY",
+        "currency": "USD",
+        "totalMinor": 3500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00118",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:57:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00118",
+        "customerId": "cust_16",
+        "region": "EU-DE",
+        "currency": "EUR",
+        "totalMinor": 1500,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00119",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:58:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00119",
+        "customerId": "cust_17",
+        "region": "TW",
+        "currency": "TWD",
+        "totalMinor": 1750,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    },
+    {
+      "id": "evt_00120",
+      "type": "order.confirmed",
+      "createdAtIso": "2026-11-15T09:59:00Z",
+      "delivery": {
+        "status": "delivered",
+        "attempts": 1,
+        "lastHttpStatus": 200,
+        "error": null
+      },
+      "data": {
+        "orderId": "ord_00120",
+        "customerId": "cust_01",
+        "region": "JP",
+        "currency": "JPY",
+        "totalMinor": 2000,
+        "metadata": {
+          "source": "checkout-web",
+          "schemaVersion": "2026-10-01",
+          "retryPolicy": "exponential-backoff"
+        }
+      }
+    }
+  ]
+}

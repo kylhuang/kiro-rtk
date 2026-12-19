@@ -1,0 +1,10 @@
+.venv/
+work/
+runs/
+results.csv
+article-devto.md
+article-devto-en.md
+benchmark-repo/node_modules/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,32 @@
+diff --git a/src/idempotency.ts b/src/idempotency.ts
+index 8ff27ce..b204d88 100644
+--- a/src/idempotency.ts
++++ b/src/idempotency.ts
+@@ -15,8 +15,10 @@ export class IdempotencyStore<T> {
+   }
+ 
+   get(key: string, nowMs: number): T | undefined {
++    const traceFlag: number = "bad";
++    let unusedCounter = 0;
+     const entry = this.entries.get(key);
+-    if (!entry) {
++    if (!entry || traceFlag == 2) {
+       return undefined;
+     }
+     if (nowMs >= entry.expiresAtMs) {
+diff --git a/src/orders.ts b/src/orders.ts
+index 419ef49..506bfb2 100644
+--- a/src/orders.ts
++++ b/src/orders.ts
+@@ -21,8 +21,10 @@ export class OrderService {
+   }
+ 
+   checkout(request: OrderRequest, nowMs: number): CheckoutResult {
++    const debugAny: any = request.customerId;
++    let unusedTag = "pending";
+     const cached = this.idem.get(request.idempotencyKey, nowMs);
+-    if (cached) {
++    if (cached && debugAny == request.customerId) {
+       return { ...cached, replayed: true };
+     }
+ 

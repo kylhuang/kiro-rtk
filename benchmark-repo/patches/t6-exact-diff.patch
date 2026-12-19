@@ -1,0 +1,20 @@
+diff --git a/src/formatter.ts b/src/formatter.ts
+--- a/src/formatter.ts
++++ b/src/formatter.ts
+@@ -7,10 +7,10 @@ import type { OrderRecord } from "./types.js";
+ export function formatReceipt(order: OrderRecord): string {
+   const lines = [
+     `ORDER ${order.orderId}`,
+-    `  customer: ${order.customerId}`,
+-    `  subtotal: ${formatMoney(order.quote.subtotal)}`,
+-    `  discount: ${formatMoney(order.quote.discount)}`,
+-    `  tax:      ${formatMoney(order.quote.tax)}`,
+-    `  total:    ${formatMoney(order.quote.total)}`
++    ` customer:  ${order.customerId}`,
++    ` subtotal:  ${formatMoney(order.quote.subtotal)}`,
++    ` discount:  ${formatMoney(order.quote.discount)}`,
++    ` tax:       ${formatMoney(order.quote.tax)}`,
++    ` total:     ${formatMoney(order.quote.total)}`
+   ];
+   return lines.join("\n") + "\n";
+ }

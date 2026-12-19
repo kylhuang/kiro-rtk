@@ -1,0 +1,46 @@
+run_id,task_id,task_label,arm,tool_output_tokens,credits_used,system_steering_tokens,conversation_tokens,turns,rtk_recalls,rtk_bypasses,pass_at_1,duration_sec,model,effort
+r001_T2_baseline,T2,Code Search,baseline,,,,,,,,1,18.98,claude-haiku-5.5,medium
+r002_T2_steering,T2,Code Search,steering,,,,,,,,1,22.91,claude-haiku-5.5,medium
+r003_T2_hook,T2,Code Search,hook,,,,,,,,1,16.57,claude-haiku-5.5,medium
+r004_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,23.16,claude-haiku-5.5,medium
+r005_T4_steering,T4,Lint & Types,steering,,,,,,,,1,25.45,claude-haiku-5.5,medium
+r006_T4_hook,T4,Lint & Types,hook,,,,,,,,1,27.99,claude-haiku-5.5,medium
+r007_T5_baseline,T5,Log & JSON,baseline,,,,,,,,1,15.74,claude-haiku-5.5,medium
+r008_T5_steering,T5,Log & JSON,steering,,,,,,,,1,15.95,claude-haiku-5.5,medium
+r009_T5_hook,T5,Log & JSON,hook,,,,,,,,1,15.65,claude-haiku-5.5,medium
+r010_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,36.21,claude-haiku-5.5,medium
+r011_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,26.33,claude-haiku-5.5,medium
+r012_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,22.18,claude-haiku-5.5,medium
+r013_T8_baseline,T8,Log Cliff (137K),baseline,,,,,,,,1,40.33,claude-haiku-5.5,medium
+r014_T8_steering,T8,Log Cliff (137K),steering,,,,,,,,0,26.38,claude-haiku-5.5,medium
+r015_T8_hook,T8,Log Cliff (137K),hook,,,,,,,,1,55.46,claude-haiku-5.5,medium
+r016_T2_steering,T2,Code Search,steering,,,,,,,,1,20.1,claude-haiku-5.5,medium
+r017_T2_hook,T2,Code Search,hook,,,,,,,,1,14.74,claude-haiku-5.5,medium
+r018_T2_baseline,T2,Code Search,baseline,,,,,,,,1,19.9,claude-haiku-5.5,medium
+r019_T4_steering,T4,Lint & Types,steering,,,,,,,,1,25.68,claude-haiku-5.5,medium
+r020_T4_hook,T4,Lint & Types,hook,,,,,,,,1,27.41,claude-haiku-5.5,medium
+r021_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,23.91,claude-haiku-5.5,medium
+r022_T5_steering,T5,Log & JSON,steering,,,,,,,,1,15.86,claude-haiku-5.5,medium
+r023_T5_hook,T5,Log & JSON,hook,,,,,,,,1,15.56,claude-haiku-5.5,medium
+r024_T5_baseline,T5,Log & JSON,baseline,,,,,,,,1,14.72,claude-haiku-5.5,medium
+r025_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,24.51,claude-haiku-5.5,medium
+r026_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,26.81,claude-haiku-5.5,medium
+r027_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,25.31,claude-haiku-5.5,medium
+r028_T8_steering,T8,Log Cliff (137K),steering,,,,,,,,1,48.56,claude-haiku-5.5,medium
+r029_T8_hook,T8,Log Cliff (137K),hook,,,,,,,,1,44.7,claude-haiku-5.5,medium
+r030_T8_baseline,T8,Log Cliff (137K),baseline,,,,,,,,1,60.94,claude-haiku-5.5,medium
+r031_T2_hook,T2,Code Search,hook,,,,,,,,1,18.98,claude-haiku-5.5,medium
+r032_T2_baseline,T2,Code Search,baseline,,,,,,,,1,16.49,claude-haiku-5.5,medium
+r033_T2_steering,T2,Code Search,steering,,,,,,,,1,20.58,claude-haiku-5.5,medium
+r034_T4_hook,T4,Lint & Types,hook,,,,,,,,1,48.21,claude-haiku-5.5,medium
+r035_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,22.85,claude-haiku-5.5,medium
+r036_T4_steering,T4,Lint & Types,steering,,,,,,,,1,25.27,claude-haiku-5.5,medium
+r037_T5_hook,T5,Log & JSON,hook,,,,,,,,1,14.46,claude-haiku-5.5,medium
+r038_T5_baseline,T5,Log & JSON,baseline,,,,,,,,1,15.33,claude-haiku-5.5,medium
+r039_T5_steering,T5,Log & JSON,steering,,,,,,,,1,14.97,claude-haiku-5.5,medium
+r040_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,21.29,claude-haiku-5.5,medium
+r041_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,22.87,claude-haiku-5.5,medium
+r042_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,29.69,claude-haiku-5.5,medium
+r043_T8_hook,T8,Log Cliff (137K),hook,,,,,,,,1,49.0,claude-haiku-5.5,medium
+r044_T8_baseline,T8,Log Cliff (137K),baseline,,,,,,,,1,51.52,claude-haiku-5.5,medium
+r045_T8_steering,T8,Log Cliff (137K),steering,,,,,,,,1,52.45,claude-haiku-5.5,medium

@@ -1,0 +1,37 @@
+run_id,task_id,task_label,arm,tool_output_tokens,credits_used,system_steering_tokens,conversation_tokens,turns,rtk_recalls,rtk_bypasses,pass_at_1,duration_sec,model,effort
+r001_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,22.55,claude-sonnet-5.5,medium
+r002_T1_steering,T1,Git Triage,steering,,,,,,,,1,24.43,claude-sonnet-5.5,medium
+r003_T1_hook,T1,Git Triage,hook,,,,,,,,1,21.68,claude-sonnet-5.5,medium
+r004_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,19.28,claude-sonnet-5.5,medium
+r005_T3_steering,T3,Test Suite,steering,,,,,,,,1,19.08,claude-sonnet-5.5,medium
+r006_T3_hook,T3,Test Suite,hook,,,,,,,,1,17.37,claude-sonnet-5.5,medium
+r007_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,17.74,claude-sonnet-5.5,medium
+r008_T4_steering,T4,Lint & Types,steering,,,,,,,,1,18.15,claude-sonnet-5.5,medium
+r009_T4_hook,T4,Lint & Types,hook,,,,,,,,1,22.26,claude-sonnet-5.5,medium
+r010_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,22.58,claude-sonnet-5.5,medium
+r011_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,19.8,claude-sonnet-5.5,medium
+r012_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,18.79,claude-sonnet-5.5,medium
+r013_T1_steering,T1,Git Triage,steering,,,,,,,,1,20.8,claude-sonnet-5.5,medium
+r014_T1_hook,T1,Git Triage,hook,,,,,,,,1,20.5,claude-sonnet-5.5,medium
+r015_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,23.51,claude-sonnet-5.5,medium
+r016_T3_steering,T3,Test Suite,steering,,,,,,,,1,19.28,claude-sonnet-5.5,medium
+r017_T3_hook,T3,Test Suite,hook,,,,,,,,1,19.47,claude-sonnet-5.5,medium
+r018_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,17.28,claude-sonnet-5.5,medium
+r019_T4_steering,T4,Lint & Types,steering,,,,,,,,1,18.49,claude-sonnet-5.5,medium
+r020_T4_hook,T4,Lint & Types,hook,,,,,,,,1,22.22,claude-sonnet-5.5,medium
+r021_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,17.53,claude-sonnet-5.5,medium
+r022_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,20.24,claude-sonnet-5.5,medium
+r023_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,16.13,claude-sonnet-5.5,medium
+r024_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,19.54,claude-sonnet-5.5,medium
+r025_T1_hook,T1,Git Triage,hook,,,,,,,,1,24.37,claude-sonnet-5.5,medium
+r026_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,20.82,claude-sonnet-5.5,medium
+r027_T1_steering,T1,Git Triage,steering,,,,,,,,1,23.85,claude-sonnet-5.5,medium
+r028_T3_hook,T3,Test Suite,hook,,,,,,,,1,21.97,claude-sonnet-5.5,medium
+r029_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,18.61,claude-sonnet-5.5,medium
+r030_T3_steering,T3,Test Suite,steering,,,,,,,,1,20.91,claude-sonnet-5.5,medium
+r031_T4_hook,T4,Lint & Types,hook,,,,,,,,1,25.08,claude-sonnet-5.5,medium
+r032_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,17.77,claude-sonnet-5.5,medium
+r033_T4_steering,T4,Lint & Types,steering,,,,,,,,1,16.94,claude-sonnet-5.5,medium
+r034_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,17.47,claude-sonnet-5.5,medium
+r035_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,16.15,claude-sonnet-5.5,medium
+r036_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,19.19,claude-sonnet-5.5,medium

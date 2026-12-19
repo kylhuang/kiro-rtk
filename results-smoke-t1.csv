@@ -1,0 +1,4 @@
+run_id,task_id,task_label,arm,tool_output_tokens,credits_used,system_steering_tokens,conversation_tokens,turns,rtk_recalls,rtk_bypasses,pass_at_1,duration_sec,model,effort
+r001_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,34.76,claude-haiku-5.5,medium
+r002_T1_steering,T1,Git Triage,steering,,,,,,,,1,26.11,claude-haiku-5.5,medium
+r003_T1_hook,T1,Git Triage,hook,,,,,,,,1,26.58,claude-haiku-5.5,medium

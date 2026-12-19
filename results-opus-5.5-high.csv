@@ -1,0 +1,37 @@
+run_id,task_id,task_label,arm,tool_output_tokens,credits_used,system_steering_tokens,conversation_tokens,turns,rtk_recalls,rtk_bypasses,pass_at_1,duration_sec,model,effort
+r001_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,55.98,claude-opus-5.5,high
+r002_T1_steering,T1,Git Triage,steering,,,,,,,,1,57.06,claude-opus-5.5,high
+r003_T1_hook,T1,Git Triage,hook,,,,,,,,1,66.28,claude-opus-5.5,high
+r004_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,24.62,claude-opus-5.5,high
+r005_T3_steering,T3,Test Suite,steering,,,,,,,,1,28.62,claude-opus-5.5,high
+r006_T3_hook,T3,Test Suite,hook,,,,,,,,1,30.53,claude-opus-5.5,high
+r007_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,26.3,claude-opus-5.5,high
+r008_T4_steering,T4,Lint & Types,steering,,,,,,,,1,27.86,claude-opus-5.5,high
+r009_T4_hook,T4,Lint & Types,hook,,,,,,,,1,36.96,claude-opus-5.5,high
+r010_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,26.36,claude-opus-5.5,high
+r011_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,32.7,claude-opus-5.5,high
+r012_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,21.87,claude-opus-5.5,high
+r013_T1_steering,T1,Git Triage,steering,,,,,,,,1,41.29,claude-opus-5.5,high
+r014_T1_hook,T1,Git Triage,hook,,,,,,,,1,50.42,claude-opus-5.5,high
+r015_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,57.62,claude-opus-5.5,high
+r016_T3_steering,T3,Test Suite,steering,,,,,,,,1,24.78,claude-opus-5.5,high
+r017_T3_hook,T3,Test Suite,hook,,,,,,,,1,24.72,claude-opus-5.5,high
+r018_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,25.28,claude-opus-5.5,high
+r019_T4_steering,T4,Lint & Types,steering,,,,,,,,1,30.82,claude-opus-5.5,high
+r020_T4_hook,T4,Lint & Types,hook,,,,,,,,1,39.31,claude-opus-5.5,high
+r021_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,26.69,claude-opus-5.5,high
+r022_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,29.74,claude-opus-5.5,high
+r023_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,26.78,claude-opus-5.5,high
+r024_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,25.0,claude-opus-5.5,high
+r025_T1_hook,T1,Git Triage,hook,,,,,,,,1,53.48,claude-opus-5.5,high
+r026_T1_baseline,T1,Git Triage,baseline,,,,,,,,1,46.18,claude-opus-5.5,high
+r027_T1_steering,T1,Git Triage,steering,,,,,,,,1,54.39,claude-opus-5.5,high
+r028_T3_hook,T3,Test Suite,hook,,,,,,,,1,32.36,claude-opus-5.5,high
+r029_T3_baseline,T3,Test Suite,baseline,,,,,,,,1,24.79,claude-opus-5.5,high
+r030_T3_steering,T3,Test Suite,steering,,,,,,,,1,35.83,claude-opus-5.5,high
+r031_T4_hook,T4,Lint & Types,hook,,,,,,,,1,36.72,claude-opus-5.5,high
+r032_T4_baseline,T4,Lint & Types,baseline,,,,,,,,1,28.88,claude-opus-5.5,high
+r033_T4_steering,T4,Lint & Types,steering,,,,,,,,1,27.67,claude-opus-5.5,high
+r034_T7_hook,T7,Large Suite (418),hook,,,,,,,,1,22.65,claude-opus-5.5,high
+r035_T7_baseline,T7,Large Suite (418),baseline,,,,,,,,1,22.01,claude-opus-5.5,high
+r036_T7_steering,T7,Large Suite (418),steering,,,,,,,,1,24.59,claude-opus-5.5,high
